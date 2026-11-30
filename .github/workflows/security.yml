@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
       # Kiem dung tap phu thuoc da khoa trong uv.lock (khong gom nhom dev), khong phai ban
       # moi nhat tren PyPI: day la thu that su chay tren may chu.
       - name: Xuat danh sach phu thuoc tu uv.lock
@@ -37,7 +37,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
       # Bo luat lay tu pyproject.toml, nen chay "uvx ruff check" tren may cho cung ket qua.
       - name: ruff check
         run: uvx ruff check --output-format github
@@ -60,7 +60,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
       # verify_task.py tu dat DATABASE_URL, UPLOAD_DIR va khoa gia vao thu muc tam, de trong
       # GEMINI_API_KEY: khong can bi mat nao cua repo va khong goi Gemini that.
       - name: verify_task.py
