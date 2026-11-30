@@ -80,7 +80,7 @@ sqlalchemy==2.0.54
     # via pediatric-gastro-ai-assistant
 starlette==1.6.0
     # via fastapi
-tenacity==9.1.4
+tenacity==9.2.1
     # via google-genai
 typing-extensions==4.16.0
     # via
