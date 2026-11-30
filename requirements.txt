@@ -11,7 +11,7 @@ anyio==4.15.1
     #   starlette
 bcrypt==5.0.0
     # via pediatric-gastro-ai-assistant
-certifi==2026.10.19
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
