@@ -50,7 +50,7 @@ jobs:
         with:
           # Quet TOAN BO lich su: mot khoa da commit roi xoa o commit sau van con trong git.
           fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v2
+      - uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
